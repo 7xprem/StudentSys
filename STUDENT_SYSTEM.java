@@ -40,9 +40,9 @@ public class STUDENT {
       System.out.print("Enter the Course: ");
       String course = sc.nextLine();
 
-      sc.nextLine(); // FIX
+      sc.nextLine();
       System.out.print("Enter Name:");
-      String name = sc.nextLine(); // FIX
+      String name = sc.nextLine();
 
       student_list.add(new STUDENT(ID, course, name));
     }
@@ -76,9 +76,9 @@ public class STUDENT {
     System.out.print("Enter ID: ");
     int ID = sc.nextInt();
 
-    sc.nextLine(); // FIX
+    sc.nextLine();
     System.out.print("Enter Course: ");
-    String course = sc.nextLine(); // FIX
+    String course = sc.nextLine();
 
     System.out.print("Enter Name: ");
     String name = sc.nextLine();
@@ -165,7 +165,7 @@ public class STUDENT {
             "NAME:- " + student_list.get(i).student_name + "   " +
             "ID:" + student_list.get(i).student_id + "   " +
             "COURSE:- " + student_list.get(i).student_course + " " + "]");
-        found = true; // FIX
+        found = true;
       }
     }
 
@@ -184,17 +184,12 @@ public class STUDENT {
       if (key == s.student_id) {
 
         System.out.println("UPDATIN'.....");
-
-// 1. Input ID
         System.out.print("ID: ");
         s.student_id = sc.nextInt();
-        sc.nextLine(); // Consume the leftover newline
-
-// 2. Input Course (Notice the space and pipe before the label)
+        sc.nextLine();
         System.out.print("Course: ");
         s.student_course = sc.nextLine();
-
-// 3. Input Name
+        
         System.out.print("Name: ");
         s.student_name = sc.nextLine();
 
